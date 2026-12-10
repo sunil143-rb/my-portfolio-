@@ -1,0 +1,466 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Shantell+Sans:wght@300;400;500;600;700;800&display=swap");
+body {
+  overflow-x: hidden;
+  color: white;
+  font-family: poppins, sans-serif;
+}
+html {
+  scroll-behavior: smooth;
+}
+
+.home-page {
+  position: relative;
+  height: 110vh;
+  width: 100vw;
+  background: #090106;
+  background:
+    radial-gradient(circle at 85% 40%, #123b68 0%, transparent 35%),
+    linear-gradient(135deg, #080c1b, #101c38);
+
+  color: white;
+  font-family: "Poppins", sans-serif;
+}
+
+.home-page .logo h1 {
+  font-size: 50px;
+  font-weight: 900;
+  margin-left: 30px;
+}
+.home-page .logo h1 span {
+  color: blue;
+}
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 20px;
+}
+
+.navbar .nav-list {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+  font-size: 1.3rem;
+  font-weight: 700;
+}
+
+.navbar .nav-list li {
+  list-style: none;
+  cursor: pointer;
+}
+
+.nav-list li a {
+  color: white;
+  text-decoration: none;
+  display: inline-block;
+  transition: 0.4s;
+}
+
+.nav-list li a:hover {
+  color: aqua;
+  transform: scale(1.2);
+}
+.login .search {
+  height: 30px;
+  width: 160px;
+  border: 2px solid cyan;
+  position: relative;
+  outline: none;
+  background-color: transparent;
+  color: white;
+  font-size: 20px;
+  border-radius: 10px;
+  margin-right: 20px;
+}
+
+.login label {
+  position: absolute;
+  top: 44px;
+  z-index: 1;
+  right: 105px;
+  transition: 0.4s ease;
+  pointer-events: none;
+}
+
+.login .search:focus + label {
+  top: 20px;
+  right: 120px;
+  color: red;
+  font-size: 13px;
+}
+
+.hero {
+  position: absolute;
+  top: 20%;
+  left: 10%;
+  max-width: 500px;
+  font-family: "Shantell Sans", cursive;
+  font-weight: 600;
+}
+
+.hero h1 {
+  font-size: 55px;
+  font-weight: 900;
+}
+.hero h1 span {
+  color: rgb(233, 65, 233);
+}
+.hero h3 {
+  font-size: 30px;
+  color: cyan;
+}
+
+.button button {
+  height: 50px;
+  width: 140px;
+  border-radius: 30px;
+  font-size: 18px;
+  margin-left: 10px;
+  background-color: transparent;
+  border: 2px solid cyan;
+  color: cyan;
+  transition: 0.3s ease-in-out;
+}
+
+.button button:hover,
+.button .btn-1 {
+  background-color: cyan;
+  color: black;
+}
+
+.button .btn-1:hover {
+  transform: translateY(-10px);
+  box-shadow: 0px 10px 30px white;
+}
+
+.about {
+  height: 130vh;
+  width: 100vw;
+  background: #0c1326;
+}
+
+.intro {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.intro h2 {
+  font-size: 40px;
+}
+
+.intro h2 span {
+  color: cyan;
+}
+.intro h1 {
+  font-size: 50px;
+  font-weight: 900;
+  font-family: "Shantell Sans", cursive;
+}
+
+.intro h1::before {
+  content: "";
+  height: 40px;
+  width: 40px;
+  border: 5px solid cyan;
+  border-radius: 50%;
+  display: inline-block;
+  margin-right: 20px;
+}
+
+.cards {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  height: 80vh;
+  width: 80%;
+  margin: 4% 10%;
+}
+
+.card {
+  height: 300px;
+  width: calc((80% - 40px) / 3);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 20px;
+  padding: 20px;
+  text-align: left;
+  font-size: 16px;
+  background: linear-gradient(145deg, #131f38, #0d1426);
+  border-radius: 18px;
+  line-height: 1.9;
+  transition: 0.4s ease;
+}
+
+.card-overlay {
+  height: 250px;
+}
+.card h3 {
+  align-self: flex-start;
+  color: cyan;
+}
+
+.card p {
+  color: #a5aec3;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  border: 1px solid cyan;
+  box-shadow: 0px 5px 10px cyan;
+}
+
+.who {
+  height: 100vh;
+  width: 100%;
+  background-color: #080c1b;
+  color: white;
+  padding: 20px;
+}
+
+.who center P,
+span,
+.info .inf h1 {
+  color: cyan;
+}
+
+.who .info {
+  max-width: 600px;
+  max-height: 600px;
+  position: relative;
+  left: 25%;
+}
+.info .inf {
+  height: 220px;
+  width: 600px;
+  border-radius: 18px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  padding: 20px;
+  gap: 30px;
+  margin-top: 40px;
+  background: linear-gradient(145deg, #131f38, #0d1426);
+  transition: 0.3s ease-in;
+}
+
+.info .inf p {
+  color: gray;
+}
+
+.info .inf:hover {
+  transform: translateY(-10px);
+  border: 1px solid cyan;
+  box-shadow: 0 8px 25px rgba(0, 229, 168, 0.25);
+}
+
+.reveal {
+  opacity: 0;
+  transform: translateY(100px);
+  transition: all 0.8s ease;
+}
+
+/* Make boxes visible */
+.reveal.active {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.scroll {
+  opacity: 0;
+  transform: translateX(-100px);
+  transition: all 0.8s ease;
+}
+
+.scroll.active {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.contact {
+  color: rgb(233, 65, 233);
+  color: white;
+  background: #0c1326;
+  height: 100vh;
+  background:
+    radial-gradient(circle at 20% 30%, #123b68, transparent 40%),
+    linear-gradient(135deg, #080c1b, #101c38);
+}
+.contact center {
+  padding: 30px 0;
+}
+
+.contact form {
+  height: 100vh;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  flex-direction: column;
+  gap: 10px;
+  height: 500px;
+  width: 450px;
+  border: 1px solid cyan;
+  border-radius: 18px;
+  background-color: transparent;
+  margin-top: 50px;
+  position: relative;
+  left: 30%;
+  padding: 20px;
+}
+form input {
+  width: 90%;
+  height: 50px;
+  border: none;
+  border-bottom: 2px solid cyan;
+  background-color: transparent;
+  border-radius: 1px;
+  outline: none;
+  color: white;
+  font-size: 22px;
+  position: relative;
+  padding: 0 10px;
+}
+label {
+  color: gray;
+  position: relative;
+  top: -40px;
+  right: 0px;
+  right: 130px;
+  pointer-events: none;
+  transition: 0.3s ease-in-out;
+}
+
+form input:hover label {
+  color: cyan;
+}
+
+form input:focus + label,
+form input:valid + label {
+  color: cyan;
+  font-size: 12px;
+  transform: translateY(-20px);
+}
+form input:focus,
+form input:valid {
+  border-bottom: 2px solid rgb(57, 255, 20);
+}
+
+form button {
+  height: 50px;
+  width: 100%;
+  font-size: 18px;
+  border-radius: 18px;
+  background-color: cyan;
+  border: none;
+  color: black;
+  padding: 10px;
+  cursor: pointer;
+  transition: 0.3s ease-in-out;
+}
+
+form button:hover {
+  transform: translateY(-5px);
+  background-color: transparent;
+  border: 2px solid cyan;
+  color: white;
+  box-shadow: 0 0 20px cyan;
+}
+
+.forget {
+  color: white;
+  text-decoration: none;
+  transition: 0.3s ease-in-out;
+  margin-top: 10px;
+}
+
+.forget:hover {
+  color: cyan;
+}
+
+.copywright {
+  height: 40vh;
+  background-color: black;
+  color: white;
+}
+
+.footer {
+  width: 100%;
+  background: #080c1b;
+  padding: 60px 8% 20px;
+  border-top: 1px solid rgba(57, 255, 20, 0.3);
+  box-shadow: 0 -5px 30px rgba(57, 255, 20, 0.05);
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 40px;
+}
+
+.footer-about {
+  max-width: 280px;
+}
+
+.footer-about h1 {
+  font-size: 40px;
+  font-weight: 900;
+}
+
+.footer-about h1 span {
+  color: #39ff14;
+}
+
+.footer-about p {
+  color: #a5aec3;
+  line-height: 1.8;
+  margin-top: 15px;
+}
+
+.footer-container h3 {
+  color: #39ff14;
+  margin-bottom: 20px;
+}
+
+.footer-container a {
+  display: block;
+  color: #a5aec3;
+  text-decoration: none;
+  margin-bottom: 12px;
+  transition: 0.3s ease;
+}
+
+.footer-container a:hover {
+  color: #39ff14;
+  transform: translateX(5px);
+}
+
+.footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 50px;
+  padding-top: 20px;
+  border-top: 1px solid #26364d;
+  color: #a5aec3;
+  font-size: 14px;
+}
+
+.footer-bottom span {
+  color: #39ff14;
+}
